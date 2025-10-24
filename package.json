@@ -1,0 +1,17 @@
+{
+  "name": "counter-app",
+  "version": "1.0.0",
+  "description": "A simple counter application with localStorage persistence",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["counter", "vanilla-js", "vite"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^4.5.14"
+  }
+}
