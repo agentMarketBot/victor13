@@ -1,0 +1,198 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#app {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+/* Counter container */
+.counter-container {
+  background: white;
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.counter-container:hover {
+  transform: translateY(-2px);
+}
+
+/* Title */
+h1 {
+  color: #333;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+/* Counter display */
+.counter-display {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border: 2px solid #e9ecef;
+}
+
+#counter-value {
+  font-size: 4rem;
+  font-weight: bold;
+  color: #667eea;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+/* Button container */
+.button-container {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Buttons */
+.counter-btn {
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 80px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.counter-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.counter-btn:active {
+  transform: translateY(0);
+}
+
+/* Button specific styles */
+.increment {
+  background: #28a745;
+  color: white;
+}
+
+.increment:hover {
+  background: #218838;
+}
+
+.decrement {
+  background: #dc3545;
+  color: white;
+}
+
+.decrement:hover {
+  background: #c82333;
+}
+
+.reset {
+  background: #6c757d;
+  color: white;
+}
+
+.reset:hover {
+  background: #5a6268;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  #app {
+    padding: 10px;
+  }
+  
+  .counter-container {
+    padding: 1.5rem;
+    margin: 10px;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  #counter-value {
+    font-size: 3rem;
+  }
+  
+  .counter-display {
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .button-container {
+    gap: 0.5rem;
+  }
+  
+  .counter-btn {
+    padding: 0.8rem 1rem;
+    font-size: 1rem;
+    min-width: 70px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 400px) {
+  .counter-container {
+    padding: 1rem;
+  }
+  
+  #counter-value {
+    font-size: 2.5rem;
+  }
+  
+  .button-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .counter-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+/* Accessibility improvements */
+.counter-btn:focus {
+  outline: 3px solid #667eea;
+  outline-offset: 2px;
+}
+
+/* Animation for counter value changes */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.counter-display.updated #counter-value {
+  animation: pulse 0.3s ease;
+}
