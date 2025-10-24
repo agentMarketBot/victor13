@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 3rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.counter-display {
+    margin: 2rem 0;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 15px;
+    border: 2px solid #e9ecef;
+}
+
+#counter-value {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #495057;
+    font-family: 'Courier New', monospace;
+}
+
+.controls {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 80px;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-increment {
+    background: linear-gradient(135deg, #28a745, #20c997);
+}
+
+.btn-increment:hover {
+    background: linear-gradient(135deg, #218838, #1ea87a);
+}
+
+.btn-decrement {
+    background: linear-gradient(135deg, #dc3545, #fd7e14);
+}
+
+.btn-decrement:hover {
+    background: linear-gradient(135deg, #c82333, #e8670e);
+}
+
+.btn-reset {
+    background: linear-gradient(135deg, #6c757d, #495057);
+}
+
+.btn-reset:hover {
+    background: linear-gradient(135deg, #5a6268, #3d4043);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 2rem 1.5rem;
+        margin: 1rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #counter-value {
+        font-size: 3rem;
+    }
+
+    .counter-display {
+        margin: 1.5rem 0;
+        padding: 1.5rem;
+    }
+
+    .controls {
+        gap: 0.8rem;
+    }
+
+    .btn {
+        padding: 0.8rem 1.2rem;
+        font-size: 1.2rem;
+        min-width: 70px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 1.5rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.3rem;
+    }
+
+    #counter-value {
+        font-size: 2.5rem;
+    }
+
+    .counter-display {
+        margin: 1rem 0;
+        padding: 1rem;
+    }
+
+    .controls {
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .btn {
+        padding: 0.7rem 1rem;
+        font-size: 1.1rem;
+        width: 100%;
+    }
+}
