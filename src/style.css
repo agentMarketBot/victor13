@@ -1,0 +1,212 @@
+:root {
+  --primary-color: #646cff;
+  --primary-hover: #535bf2;
+  --text-color: #213547;
+  --background-color: #ffffff;
+  --button-bg: #f9f9f9;
+  --button-border: #e1e1e1;
+  --button-hover: #f1f1f1;
+  --reset-color: #ff6b6b;
+  --reset-hover: #ff5252;
+  --increment-color: #51cf66;
+  --increment-hover: #40c057;
+  --decrement-color: #ffa726;
+  --decrement-hover: #ff9800;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: inherit;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+#app {
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.counter-container {
+  background: var(--background-color);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  border: 1px solid var(--button-border);
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: var(--text-color);
+}
+
+.counter-display {
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 2rem 0;
+  padding: 1rem;
+  background: var(--button-bg);
+  border-radius: 12px;
+  border: 2px solid var(--button-border);
+  min-height: 6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.button-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.counter-btn {
+  font-size: 1.5rem;
+  font-weight: 600;
+  padding: 1rem 1.5rem;
+  border: 2px solid var(--button-border);
+  border-radius: 12px;
+  background: var(--button-bg);
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 80px;
+  user-select: none;
+  outline: none;
+}
+
+.counter-btn:hover {
+  background: var(--button-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.counter-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.counter-btn.increment {
+  background: var(--increment-color);
+  border-color: var(--increment-color);
+  color: white;
+}
+
+.counter-btn.increment:hover {
+  background: var(--increment-hover);
+  border-color: var(--increment-hover);
+}
+
+.counter-btn.decrement {
+  background: var(--decrement-color);
+  border-color: var(--decrement-color);
+  color: white;
+}
+
+.counter-btn.decrement:hover {
+  background: var(--decrement-hover);
+  border-color: var(--decrement-hover);
+}
+
+.counter-btn.reset {
+  background: var(--reset-color);
+  border-color: var(--reset-color);
+  color: white;
+}
+
+.counter-btn.reset:hover {
+  background: var(--reset-hover);
+  border-color: var(--reset-hover);
+}
+
+.counter-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.counter-btn:disabled:hover {
+  background: var(--button-bg);
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .counter-container {
+    padding: 1.5rem;
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .counter-display {
+    font-size: 3rem;
+    margin: 1.5rem 0;
+    min-height: 5rem;
+  }
+  
+  .button-group {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .counter-btn {
+    font-size: 1.25rem;
+    padding: 0.875rem 1.25rem;
+    width: 100%;
+  }
+}
+
+@media (max-width: 320px) {
+  .counter-container {
+    padding: 1rem;
+  }
+  
+  .counter-display {
+    font-size: 2.5rem;
+    min-height: 4rem;
+  }
+  
+  .counter-btn {
+    font-size: 1.125rem;
+    padding: 0.75rem 1rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-color: #ffffff;
+    --background-color: #1a1a1a;
+    --button-bg: #2a2a2a;
+    --button-border: #404040;
+    --button-hover: #353535;
+  }
+}
